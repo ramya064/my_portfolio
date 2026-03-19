@@ -1,0 +1,33 @@
+MADDALA RAMYA
+Software Engineer / Front-End Developer
+
+SUMMARY
+Computer Science graduate with strong skills in Java, JavaScript, and React.
+Passionate about building responsive, user-friendly applications and solving real-world problems.
+
+EDUCATION
+- B.Tech in Computer Science and Engineering | CGPA: 8.2
+- Diploma in Electronics and Communication Engineering
+
+INTERNSHIP
+Java Full Stack Intern | EduSkills
+- Worked on frontend and backend modules
+- Built reusable React components
+- Improved debugging and code structure
+- Worked with Java, React, and SQL
+
+SKILLS
+- Programming: Java, JavaScript
+- Frontend: React.js, HTML, CSS, Bootstrap
+- Tools: Git, GitHub, VS Code
+- Concepts: API Integration, State Management, Problem Solving
+
+CERTIFICATIONS
+- Java - HackerRank
+- HTML5 - Infosys
+- Web Development - edX
+
+CONTACT
+Email: ramya.maddala.dev@gmail.com
+GitHub: https://github.com/maddala-ramya
+LinkedIn: https://www.linkedin.com/in/maddala-ramya
